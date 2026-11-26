@@ -6,7 +6,7 @@ MerMEId MeLODy is an open-source project maintained by a community of musicologi
 
 ## Community Call
 
-We hold an open Community Call on the **fourth Thursday of every month at 4 pm CET**. Everyone is welcome to join.
+We hold an open Community Call on the **fourth Thursday of every month at 3 pm CET**. Everyone is welcome to join.
 
 - **Agenda:** collected in advance from open issues and discussions, with room to talk about the community's needs and wishes.
 - **Zoom:** https://adwmainz.zoom.us/j/98281713354?pwd=M4o3Ftlhskm3Cbb14mnegGCa6XYwbO.1

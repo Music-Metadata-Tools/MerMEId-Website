@@ -1,6 +1,13 @@
 # Upcoming Events
 
-There are currently no events scheduled.
+## Community Call
+
+We hold an open Community Call on the **fourth Thursday of every month at 4 pm CET**. Everyone is welcome to join.
+
+- **Agenda:** collected in advance from open issues and discussions, with room to talk about the community's needs and wishes.
+- **Zoom:** https://adwmainz.zoom.us/j/98281713354?pwd=M4o3Ftlhskm3Cbb14mnegGCa6XYwbO.1
+
+## More
 
 Check back here for future workshops, training sessions, and conference appearances. Announcements are also posted in:
 

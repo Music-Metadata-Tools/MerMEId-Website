@@ -8,7 +8,7 @@ MerMEId MeLODy is an open-source project maintained by a community of musicologi
 
 We hold an open Community Call on the **fourth Thursday of every month at 3 pm CET**. Everyone is welcome to join.
 
-- **Agenda:** collected in advance from open issues and discussions, with room to talk about the community's needs and wishes.
+- **Agenda:** collected in advance from open issues and discussions, with room to talk about the community's needs and wishes, [editable here](https://github.com/Music-Metadata-Tools/MerMEId-MeLODy/wiki/MerMEId-Community-Call). 
 - **Zoom:** https://adwmainz.zoom.us/j/98281713354?pwd=M4o3Ftlhskm3Cbb14mnegGCa6XYwbO.1
 - **Updates:** announcements and schedule changes are posted in the MerMEId channel of the MEI Slack workspace — [join here](https://app.slack.com/huddle/T5JFWF6F7/C01H7JK6MGR).
 

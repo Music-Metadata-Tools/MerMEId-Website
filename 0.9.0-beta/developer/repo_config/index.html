@@ -1880,7 +1880,7 @@
 <p>See <a href="../../data_model/iris/">Entity IRIs</a> for full details on IRI generation and the implications of changing this value.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>Changing <code>projectDomain</code> after entities have been created does <strong>not</strong> retroactively update existing entity IRIs. Existing entities keep their original IRIs. New entities will use the new prefix, resulting in a mixed-prefix dataset. Decide on your IRI scheme before creating any entities.</p>
+<p>Change <code>projectDomain</code> only in the editor (<strong>Repository settings</strong> → <strong>Project domain</strong>). The repository's pipeline then rewrites the IRIs of all existing entities. Editing <code>config.json</code> by hand does <strong>not</strong> update existing IRIs and results in a mixed-prefix dataset.</p>
 </div>
 <hr />
 <h3 id="idprefix"><code>IDprefix</code><a class="headerlink" href="#idprefix" title="Permanent link">&para;</a></h3>

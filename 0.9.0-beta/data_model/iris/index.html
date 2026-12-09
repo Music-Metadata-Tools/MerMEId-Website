@@ -1561,10 +1561,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#important-caveat" class="md-nav__link">
+  <a href="#changing-the-domain" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Important caveat
+        Changing the domain
       
     </span>
   </a>
@@ -1650,7 +1650,7 @@
 <p>The IRI is <strong>permanent</strong>: once an entity is created and committed to the repository, its IRI should not be changed. All other entities that reference it (via linked fields) store the IRI directly — changing it would break those references.</p>
 <hr />
 <h2 id="configurable-prefix-projectdomain">Configurable Prefix: <code>projectDomain</code><a class="headerlink" href="#configurable-prefix-projectdomain" title="Permanent link">&para;</a></h2>
-<p>The IRI prefix can be changed from <code>urn:uuid:</code> to an HTTPS namespace by setting <code>projectDomain</code> in <code>configuration/config.json</code>:</p>
+<p>The IRI prefix can be changed from <code>urn:uuid:</code> to an HTTPS namespace. It is stored as <code>projectDomain</code> in <code>configuration/config.json</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="p">{</span>
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="w">  </span><span class="nt">"projectDomain"</span><span class="p">:</span><span class="w"> </span><span class="s2">"https://example.org/"</span>
 <a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="p">}</span>
@@ -1665,8 +1665,12 @@
 <li>If your institution has a stable web presence and a namespace policy for Linked Data identifiers</li>
 <li>For catalogues intended to be integrated into the broader LOD ecosystem (e.g. accessible from Wikidata or other knowledge graphs)</li>
 </ul>
-<h3 id="important-caveat">Important caveat<a class="headerlink" href="#important-caveat" title="Permanent link">&para;</a></h3>
-<p>Changing <code>projectDomain</code> after entities have been created <strong>does not retroactively update existing IRIs</strong>. Existing entities keep their original <code>urn:uuid:</code> IRIs. Only newly created entities will use the new prefix. This means a mixed-prefix dataset is possible if the domain is changed mid-project — generally it is best to decide on the IRI scheme before creating any entities.</p>
+<h3 id="changing-the-domain">Changing the domain<a class="headerlink" href="#changing-the-domain" title="Permanent link">&para;</a></h3>
+<p>Change the domain in the editor: <strong>Repository settings</strong> (gear icon in the repository panel) → <strong>Project domain</strong>. The repository's pipeline then rewrites the IRIs of all existing entities (and incipit files) to the new domain and pushes the result to <code>main</code> in a single commit. The editor waits for the pipeline and synchronises afterwards.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Do <strong>not</strong> edit <code>projectDomain</code> in <code>config.json</code> by hand. A manual change does not rewrite existing IRIs: existing entities keep the old prefix, new entities get the new one, resulting in a mixed-prefix dataset.</p>
+</div>
 <hr />
 <h2 id="iris-in-turtle-output">IRIs in Turtle Output<a class="headerlink" href="#iris-in-turtle-output" title="Permanent link">&para;</a></h2>
 <p>Every Turtle file in the repository uses the entity's IRI as the subject of all statements:</p>

@@ -85,7 +85,7 @@ The `projectDomain` is also used for the fixed IRIs of the data catalog and the 
 See [Entity IRIs](../data_model/iris.md) for full details on IRI generation and the implications of changing this value.
 
 !!! warning
-    Changing `projectDomain` after entities have been created does **not** retroactively update existing entity IRIs. Existing entities keep their original IRIs. New entities will use the new prefix, resulting in a mixed-prefix dataset. Decide on your IRI scheme before creating any entities.
+    Change `projectDomain` only in the editor (**Repository settings** → **Project domain**). The repository's pipeline then rewrites the IRIs of all existing entities. Editing `config.json` by hand does **not** update existing IRIs and results in a mixed-prefix dataset.
 
 ---
 

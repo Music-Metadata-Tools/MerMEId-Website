@@ -60,7 +60,7 @@ The IRI is **permanent**: once an entity is created and committed to the reposit
 
 ## Configurable Prefix: `projectDomain`
 
-The IRI prefix can be changed from `urn:uuid:` to an HTTPS namespace by setting `projectDomain` in `configuration/config.json`:
+The IRI prefix can be changed from `urn:uuid:` to an HTTPS namespace. It is stored as `projectDomain` in `configuration/config.json`:
 
 ```json
 {
@@ -81,9 +81,12 @@ https://example.org/works/1031334055
 - If your institution has a stable web presence and a namespace policy for Linked Data identifiers
 - For catalogues intended to be integrated into the broader LOD ecosystem (e.g. accessible from Wikidata or other knowledge graphs)
 
-### Important caveat
+### Changing the domain
 
-Changing `projectDomain` after entities have been created **does not retroactively update existing IRIs**. Existing entities keep their original `urn:uuid:` IRIs. Only newly created entities will use the new prefix. This means a mixed-prefix dataset is possible if the domain is changed mid-project — generally it is best to decide on the IRI scheme before creating any entities.
+Change the domain in the editor: **Repository settings** (gear icon in the repository panel) → **Project domain**. The repository's pipeline then rewrites the IRIs of all existing entities (and incipit files) to the new domain and pushes the result to `main` in a single commit. The editor waits for the pipeline and synchronises afterwards.
+
+!!! warning
+    Do **not** edit `projectDomain` in `config.json` by hand. A manual change does not rewrite existing IRIs: existing entities keep the old prefix, new entities get the new one, resulting in a mixed-prefix dataset.
 
 ---
 
